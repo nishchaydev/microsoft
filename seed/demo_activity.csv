@@ -1,0 +1,701 @@
+person_email,person_name,team,event_type,code_area,technologies,description,title,occurred_at
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-06-02T14:11:47.530776
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-06-02T14:11:47.530831
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-31T14:11:47.530852
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-30T14:11:47.530859
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-28T14:11:47.530867
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-30T14:11:47.530872
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-27T14:11:47.530878
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-25T14:11:47.530882
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-20T14:11:47.530888
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-23T14:11:47.530892
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-19T14:11:47.530898
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-21T14:11:47.530903
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-18T14:11:47.530908
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-16T14:11:47.530913
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-12T14:11:47.530918
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-12T14:11:47.530923
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-10T14:11:47.530929
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-12T14:11:47.530933
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-06T14:11:47.530939
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-06T14:11:47.530946
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-06T14:11:47.530955
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-03T14:11:47.530959
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-29T14:11:47.530965
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-05-02T14:11:47.530969
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-27T14:11:47.530975
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-28T14:11:47.530979
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-24T14:11:47.530985
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-23T14:11:47.530990
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-23T14:11:47.530995
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-22T14:11:47.531000
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-18T14:11:47.531006
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-18T14:11:47.531010
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-17T14:11:47.531016
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-14T14:11:47.531020
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-15T14:11:47.531026
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-13T14:11:47.531030
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-11T14:11:47.531038
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-08T14:11:47.531042
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-07T14:11:47.531050
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-08T14:11:47.531055
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-05T14:11:47.531060
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-02T14:11:47.531064
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-04-01T14:11:47.531070
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-31T14:11:47.531075
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-27T14:11:47.531081
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-29T14:11:47.531085
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-25T14:11:47.531096
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-24T14:11:47.531101
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-22T14:11:47.531106
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-24T14:11:47.531111
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-21T14:11:47.531116
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-21T14:11:47.531121
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-19T14:11:47.531126
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-17T14:11:47.531130
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-15T14:11:47.531136
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-16T14:11:47.531140
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-10T14:11:47.531146
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-13T14:11:47.531151
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-08T14:11:47.531162
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",[payment-service] Update stripe integration,,2026-03-10T14:11:47.531166
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-05-29T14:11:47.531175
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-05-22T14:11:47.531181
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-05-15T14:11:47.531186
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-05-08T14:11:47.531191
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-05-01T14:11:47.531195
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-04-24T14:11:47.531200
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-04-17T14:11:47.531204
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-04-10T14:11:47.531211
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-04-03T14:11:47.531215
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-03-27T14:11:47.531221
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-03-20T14:11:47.531225
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-03-13T14:11:47.531230
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",,Review: update stripe handling,2026-03-06T14:11:47.531234
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-06-02T14:11:47.531242
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-06-01T14:11:47.531246
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-31T14:11:47.531252
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-06-02T14:11:47.531256
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-27T14:11:47.531264
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-30T14:11:47.531268
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-27T14:11:47.531274
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-25T14:11:47.531278
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-22T14:11:47.531286
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-24T14:11:47.531291
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-19T14:11:47.531296
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-18T14:11:47.531301
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-18T14:11:47.531306
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-15T14:11:47.531313
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-15T14:11:47.531318
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-12T14:11:47.531323
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-11T14:11:47.531328
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-08T14:11:47.531332
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-05T14:11:47.531337
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-09T14:11:47.531342
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-04T14:11:47.531347
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-06T14:11:47.531351
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-05-01T14:11:47.531357
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-29T14:11:47.531361
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-30T14:11:47.531370
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-27T14:11:47.531375
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-23T14:11:47.531380
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-27T14:11:47.531384
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-24T14:11:47.531392
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-23T14:11:47.531397
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-17T14:11:47.531402
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-18T14:11:47.531406
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-16T14:11:47.531412
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-17T14:11:47.531416
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-15T14:11:47.531424
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-12T14:11:47.531429
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-09T14:11:47.531434
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-10T14:11:47.531439
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-07T14:11:47.531444
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-06T14:11:47.531448
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-02T14:11:47.531455
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-02T14:11:47.531460
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-01T14:11:47.531465
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-04-03T14:11:47.531472
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-27T14:11:47.531477
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-31T14:11:47.531482
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-27T14:11:47.531487
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-27T14:11:47.531492
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-22T14:11:47.531497
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-24T14:11:47.531502
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-18T14:11:47.531507
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-18T14:11:47.531512
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-17T14:11:47.531517
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-15T14:11:47.531521
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-12T14:11:47.531529
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-13T14:11:47.531533
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-09T14:11:47.531539
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-13T14:11:47.531544
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-10T14:11:47.531549
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",[auth] Update jwt integration,,2026-03-10T14:11:47.531553
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-05-29T14:11:47.531559
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-05-22T14:11:47.531564
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-05-15T14:11:47.531568
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-05-08T14:11:47.531575
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-05-01T14:11:47.531579
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-04-24T14:11:47.531584
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-04-17T14:11:47.531588
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-04-10T14:11:47.531593
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-04-03T14:11:47.531597
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-03-27T14:11:47.531601
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-03-20T14:11:47.531606
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-03-13T14:11:47.531610
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,auth/legacy-session/,"jwt,session-management,redis",,Review: update jwt handling,2026-03-06T14:11:47.531616
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-06-02T14:11:47.531623
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-06-02T14:11:47.531627
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-31T14:11:47.531633
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-06-01T14:11:47.531637
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-29T14:11:47.531643
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-28T14:11:47.531647
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-23T14:11:47.531653
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-27T14:11:47.531657
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-20T14:11:47.531663
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-22T14:11:47.531669
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-21T14:11:47.531675
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-19T14:11:47.531679
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-15T14:11:47.531685
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-17T14:11:47.531689
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-11T14:11:47.531694
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-14T14:11:47.531699
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-08T14:11:47.531704
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-08T14:11:47.531708
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-07T14:11:47.531716
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-07T14:11:47.531723
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-02T14:11:47.531728
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-05-04T14:11:47.531732
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-29T14:11:47.531738
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-29T14:11:47.531742
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-30T14:11:47.531748
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-28T14:11:47.531752
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-27T14:11:47.531757
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-25T14:11:47.531762
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-23T14:11:47.531767
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-23T14:11:47.531773
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-17T14:11:47.531779
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-17T14:11:47.531783
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-17T14:11:47.531790
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-15T14:11:47.531795
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-13T14:11:47.531800
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-13T14:11:47.531805
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-10T14:11:47.531810
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-12T14:11:47.531814
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-06T14:11:47.531820
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-09T14:11:47.531824
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-04T14:11:47.531831
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-06T14:11:47.531836
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-03T14:11:47.531841
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-04-01T14:11:47.531849
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-31T14:11:47.531855
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-27T14:11:47.531859
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-26T14:11:47.531865
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-24T14:11:47.531869
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-24T14:11:47.531877
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-21T14:11:47.531882
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-21T14:11:47.531887
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-22T14:11:47.531892
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-19T14:11:47.531897
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-15T14:11:47.531901
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-13T14:11:47.531907
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-13T14:11:47.531911
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-09T14:11:47.531916
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-09T14:11:47.531921
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-06T14:11:47.531927
+sarah.chen@acme.com,Sarah Chen,Platform,commit,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",[billing] Update billing integration,,2026-03-06T14:11:47.531931
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-05-29T14:11:47.531940
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-05-22T14:11:47.531945
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-05-15T14:11:47.531949
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-05-08T14:11:47.531954
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-05-01T14:11:47.531958
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-04-24T14:11:47.531962
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-04-17T14:11:47.531967
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-04-10T14:11:47.531971
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-04-03T14:11:47.531978
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-03-27T14:11:47.531982
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-03-20T14:11:47.531986
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-03-13T14:11:47.531991
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,billing/reconciliation/,"billing,reconciliation,stripe-webhooks",,Review: update billing handling,2026-03-06T14:11:47.531995
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-06-01T14:11:47.532001
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-06-02T14:11:47.532006
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-06-02T14:11:47.532012
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-30T14:11:47.532016
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-29T14:11:47.532022
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-28T14:11:47.532026
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-27T14:11:47.532033
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-24T14:11:47.532038
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-24T14:11:47.532043
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-22T14:11:47.532048
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-17T14:11:47.532056
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-20T14:11:47.532060
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-16T14:11:47.532065
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-16T14:11:47.532070
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-12T14:11:47.532077
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-13T14:11:47.532082
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-10T14:11:47.532087
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-08T14:11:47.532091
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-07T14:11:47.532098
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-07T14:11:47.532103
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-06T14:11:47.532109
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-03T14:11:47.532113
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-05-03T14:11:47.532119
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-30T14:11:47.532123
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-27T14:11:47.532131
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-30T14:11:47.532136
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-23T14:11:47.532142
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-24T14:11:47.532146
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-21T14:11:47.532152
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-22T14:11:47.532157
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-17T14:11:47.532162
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-18T14:11:47.532166
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-17T14:11:47.532174
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-14T14:11:47.532178
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-14T14:11:47.532185
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-13T14:11:47.532190
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-08T14:11:47.532195
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-12T14:11:47.532200
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-09T14:11:47.532205
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-09T14:11:47.532209
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-03T14:11:47.532215
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-02T14:11:47.532219
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-31T14:11:47.532224
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-04-01T14:11:47.532229
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-29T14:11:47.532234
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-30T14:11:47.532239
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-24T14:11:47.532244
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-27T14:11:47.532248
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-24T14:11:47.532254
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-24T14:11:47.532258
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-20T14:11:47.532263
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-21T14:11:47.532268
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-17T14:11:47.532273
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-19T14:11:47.532279
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-13T14:11:47.532286
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-14T14:11:47.532290
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-11T14:11:47.532295
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-12T14:11:47.532302
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-06T14:11:47.532307
+sarah.chen@acme.com,Sarah Chen,Platform,commit,data-pipeline/kafka/,"kafka,event-streaming,python",[data-pipeline] Update kafka integration,,2026-03-10T14:11:47.532312
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-05-29T14:11:47.532317
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-05-22T14:11:47.532321
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-05-15T14:11:47.532326
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-05-08T14:11:47.532330
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-05-01T14:11:47.532334
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-04-24T14:11:47.532339
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-04-17T14:11:47.532343
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-04-10T14:11:47.532347
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-04-03T14:11:47.532352
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-03-27T14:11:47.532356
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-03-20T14:11:47.532360
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-03-13T14:11:47.532364
+sarah.chen@acme.com,Sarah Chen,Platform,pr_review,data-pipeline/kafka/,"kafka,event-streaming,python",,Review: update kafka handling,2026-03-06T14:11:47.532369
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-06-02T14:11:47.532379
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-06-01T14:11:47.532385
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-05-29T14:11:47.532390
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-05-27T14:11:47.532394
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-05-24T14:11:47.532398
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-05-22T14:11:47.532402
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-05-19T14:11:47.532406
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-05-17T14:11:47.532410
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-05-14T14:11:47.532418
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-05-12T14:11:47.532422
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-05-09T14:11:47.532426
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-05-07T14:11:47.532430
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-05-04T14:11:47.532434
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-05-02T14:11:47.532438
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-04-29T14:11:47.532442
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-04-27T14:11:47.532446
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-04-24T14:11:47.532450
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-04-22T14:11:47.532454
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-04-19T14:11:47.532458
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-04-17T14:11:47.532464
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-04-14T14:11:47.532468
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-04-12T14:11:47.532474
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,"Yes, that's the stripe webhook retry logic — let me show you",,2026-04-09T14:11:47.532478
+sarah.chen@acme.com,Sarah Chen,Platform,slack_answer,,,The legacy session code is in auth/legacy-session/ — I'll walk you through it,,2026-04-07T14:11:47.532482
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",minor fix,,2026-05-25T14:11:47.532490
+sarah.chen@acme.com,Sarah Chen,Platform,commit,payment-service/src/gateway/,"stripe,payment-gateway,pci-compliance",cleanup,,2026-05-18T14:11:47.532496
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",minor fix,,2026-05-27T14:11:47.532501
+sarah.chen@acme.com,Sarah Chen,Platform,commit,auth/legacy-session/,"jwt,session-management,redis",cleanup,,2026-05-18T14:11:47.532506
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-06-02T14:11:47.532513
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-06-02T14:11:47.532518
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-30T14:11:47.532524
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-29T14:11:47.532529
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-24T14:11:47.532534
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-26T14:11:47.532539
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-24T14:11:47.532544
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-22T14:11:47.532549
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-20T14:11:47.532554
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-18T14:11:47.532559
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-16T14:11:47.532564
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-14T14:11:47.532571
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-09T14:11:47.532576
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-08T14:11:47.532581
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-04T14:11:47.532586
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-07T14:11:47.532591
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-05-01T14:11:47.532596
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-05-01T14:11:47.532601
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-04-29T14:11:47.532608
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-04-29T14:11:47.532613
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-04-23T14:11:47.532618
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-04-23T14:11:47.532623
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-04-19T14:11:47.532628
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-04-22T14:11:47.532633
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-04-17T14:11:47.532638
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-04-16T14:11:47.532643
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-04-12T14:11:47.532650
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-04-14T14:11:47.532655
+james.okafor@acme.com,James Okafor,Platform,commit,platform/shared-utils/,"python,utilities",Add utility helpers,,2026-04-06T14:11:47.532660
+priya.sharma@acme.com,Priya Sharma,Platform,commit,platform/monitoring/,"prometheus,grafana",Update dashboards,,2026-04-07T14:11:47.532665
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-12-06T14:11:47.532675
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-12-03T14:11:47.532680
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-12-07T14:11:47.532684
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-12-07T14:11:47.532691
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-12-03T14:11:47.532695
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-12-05T14:11:47.532699
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-12-02T14:11:47.532705
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-12-02T14:11:47.532710
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-28T14:11:47.532714
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-12-02T14:11:47.532720
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-30T14:11:47.532724
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-29T14:11:47.532729
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-25T14:11:47.532734
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-25T14:11:47.532738
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-24T14:11:47.532743
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-25T14:11:47.532748
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-23T14:11:47.532752
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-26T14:11:47.532757
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-21T14:11:47.532762
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-18T14:11:47.532766
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-18T14:11:47.532773
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-22T14:11:47.532779
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-22T14:11:47.532783
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-18T14:11:47.532787
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-13T14:11:47.532793
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-15T14:11:47.532798
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-17T14:11:47.532806
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-17T14:11:47.532812
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-15T14:11:47.532816
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-15T14:11:47.532821
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-11T14:11:47.532826
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-10T14:11:47.532831
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-11T14:11:47.532835
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-08T14:11:47.532840
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-09T14:11:47.532845
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-08T14:11:47.532849
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-06T14:11:47.532855
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-07T14:11:47.532859
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-05T14:11:47.532864
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-04T14:11:47.532872
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-05T14:11:47.532877
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-06T14:11:47.532881
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-30T14:11:47.532887
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-30T14:11:47.532893
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-11-02T14:11:47.532898
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-31T14:11:47.532903
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-11-02T14:11:47.532908
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-29T14:11:47.532912
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-27T14:11:47.532917
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-26T14:11:47.532922
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-28T14:11:47.532926
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-24T14:11:47.532931
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-27T14:11:47.532936
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-26T14:11:47.532942
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-19T14:11:47.532948
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-23T14:11:47.532952
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-19T14:11:47.532956
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-23T14:11:47.532962
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-22T14:11:47.532966
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-19T14:11:47.532972
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-17T14:11:47.532978
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-16T14:11:47.532983
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-15T14:11:47.532987
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-17T14:11:47.532992
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-16T14:11:47.532996
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-14T14:11:47.533001
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-10T14:11:47.533006
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-10T14:11:47.533011
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-10T14:11:47.533017
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-11T14:11:47.533023
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-09T14:11:47.533027
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-11T14:11:47.533032
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-04T14:11:47.533037
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-08T14:11:47.533041
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-07T14:11:47.533046
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-08T14:11:47.533051
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-07T14:11:47.533056
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-07T14:11:47.533060
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-10-03T14:11:47.533068
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-30T14:11:47.533072
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-30T14:11:47.533077
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-03T14:11:47.533082
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-10-02T14:11:47.533089
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-30T14:11:47.533093
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-28T14:11:47.533099
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-28T14:11:47.533103
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-26T14:11:47.533108
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-25T14:11:47.533113
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-26T14:11:47.533118
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-28T14:11:47.533122
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-23T14:11:47.533127
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-19T14:11:47.533132
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-20T14:11:47.533137
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-22T14:11:47.533143
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-23T14:11:47.533147
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-19T14:11:47.533152
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-17T14:11:47.533158
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-16T14:11:47.533162
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-17T14:11:47.533172
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-15T14:11:47.533179
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-15T14:11:47.533186
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-16T14:11:47.533190
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-10T14:11:47.533196
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-12T14:11:47.533201
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-13T14:11:47.533205
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-09T14:11:47.533211
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-10T14:11:47.533216
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-09T14:11:47.533220
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-08T14:11:47.533226
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-06T14:11:47.534212
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-08T14:11:47.534219
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-05T14:11:47.534235
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-05T14:11:47.534239
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-08T14:11:47.534244
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-30T14:11:47.534251
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-09-01T14:11:47.534255
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-30T14:11:47.534260
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-31T14:11:47.534267
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-03T14:11:47.534272
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-09-01T14:11:47.534278
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-26T14:11:47.534284
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-27T14:11:47.534288
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-26T14:11:47.534296
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-25T14:11:47.534302
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-26T14:11:47.534306
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-28T14:11:47.534311
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-22T14:11:47.534317
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-22T14:11:47.534323
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-22T14:11:47.534328
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-21T14:11:47.534333
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-21T14:11:47.534338
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-20T14:11:47.534342
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-16T14:11:47.534348
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-19T14:11:47.534353
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-18T14:11:47.534357
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-16T14:11:47.534363
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-17T14:11:47.534367
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-18T14:11:47.534371
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-13T14:11:47.534377
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-14T14:11:47.534381
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-13T14:11:47.534386
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-13T14:11:47.534391
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-13T14:11:47.534398
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-12T14:11:47.534402
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-07T14:11:47.534408
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-05T14:11:47.534413
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-07T14:11:47.534417
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-05T14:11:47.534423
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-07T14:11:47.534427
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-07T14:11:47.534431
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-01T14:11:47.534437
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-03T14:11:47.534442
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-08-03T14:11:47.534447
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-31T14:11:47.534453
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-03T14:11:47.534457
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-08-01T14:11:47.534465
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-26T14:11:47.534471
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-27T14:11:47.534476
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-26T14:11:47.534483
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-28T14:11:47.534489
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-27T14:11:47.534493
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-28T14:11:47.534499
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-24T14:11:47.534505
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-21T14:11:47.534510
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-24T14:11:47.534514
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-21T14:11:47.534519
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-22T14:11:47.534524
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-24T14:11:47.534528
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-20T14:11:47.534534
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-20T14:11:47.534538
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-20T14:11:47.534543
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-17T14:11:47.534548
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-18T14:11:47.534552
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-20T14:11:47.534557
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-12T14:11:47.534563
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-14T14:11:47.534567
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-12T14:11:47.534572
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-15T14:11:47.534577
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-12T14:11:47.534582
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-15T14:11:47.534586
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-07T14:11:47.534592
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-08T14:11:47.534599
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-06T14:11:47.534604
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-08T14:11:47.534611
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-09T14:11:47.534616
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-06T14:11:47.534620
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-01T14:11:47.534626
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-04T14:11:47.534630
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-07-04T14:11:47.534635
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-01T14:11:47.534640
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-01T14:11:47.534645
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-07-05T14:11:47.534649
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-29T14:11:47.534655
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-29T14:11:47.534660
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-30T14:11:47.534664
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-29T14:11:47.534669
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-30T14:11:47.534674
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-27T14:11:47.534678
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-23T14:11:47.534684
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-21T14:11:47.534688
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-21T14:11:47.534697
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-23T14:11:47.534702
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-22T14:11:47.534707
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-23T14:11:47.534711
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-17T14:11:47.534717
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-17T14:11:47.534721
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-19T14:11:47.534725
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-16T14:11:47.534731
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-18T14:11:47.534735
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-16T14:11:47.534740
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-11T14:11:47.534745
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-15T14:11:47.534752
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-14T14:11:47.534756
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-11T14:11:47.534762
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-11T14:11:47.534766
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-11T14:11:47.534771
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-10T14:11:47.534776
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-09T14:11:47.534781
+mike.torres@acme.com,Mike Torres,Platform,commit,legacy-billing/src/reconciliation/,"legacy-billing,cron,sql",Maintenance update to legacy-billing,,2025-06-07T14:11:47.534785
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-08T14:11:47.534791
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-09T14:11:47.534798
+mike.torres@acme.com,Mike Torres,Platform,commit,infra/terraform/,"terraform,aws,infrastructure-as-code",Maintenance update to infra,,2025-06-09T14:11:47.534802
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-06-02T14:11:47.534810
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-06-02T14:11:47.534815
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-06-02T14:11:47.534820
+marcus.rivera@acme.com,Marcus Rivera,Backend,slack_answer,,,Making good progress on the rate limiter — should be done by Friday,,2026-06-02T14:11:47.534826
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-30T14:11:47.534832
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-06-01T14:11:47.534837
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-06-01T14:11:47.534842
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-30T14:11:47.534848
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-31T14:11:47.534852
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-31T14:11:47.534857
+marcus.rivera@acme.com,Marcus Rivera,Backend,slack_answer,,,Making good progress on the rate limiter — should be done by Friday,,2026-05-30T14:11:47.534862
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-28T14:11:47.534867
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-27T14:11:47.534872
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-30T14:11:47.534877
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-27T14:11:47.534882
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-24T14:11:47.534886
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-24T14:11:47.534891
+marcus.rivera@acme.com,Marcus Rivera,Backend,slack_answer,,,Making good progress on the rate limiter — should be done by Friday,,2026-05-26T14:11:47.534898
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-22T14:11:47.534904
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-23T14:11:47.534909
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-26T14:11:47.534914
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-20T14:11:47.534919
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-21T14:11:47.534923
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-22T14:11:47.534928
+marcus.rivera@acme.com,Marcus Rivera,Backend,slack_answer,,,Making good progress on the rate limiter — should be done by Friday,,2026-05-22T14:11:47.534932
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-19T14:11:47.534937
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-21T14:11:47.534942
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-21T14:11:47.534947
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-16T14:11:47.534952
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-19T14:11:47.534956
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-20T14:11:47.534964
+marcus.rivera@acme.com,Marcus Rivera,Backend,slack_answer,,,Making good progress on the rate limiter — should be done by Friday,,2026-05-18T14:11:47.534968
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-18T14:11:47.534973
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-17T14:11:47.534977
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-14T14:11:47.534982
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-16T14:11:47.534987
+marcus.rivera@acme.com,Marcus Rivera,Backend,commit,backend/src/rate-limiter/,"redis,node,express",Implement token bucket rate limiter,,2026-05-15T14:11:47.534992
+aisha.johnson@acme.com,Aisha Johnson,Backend,commit,backend/src/throttle/,"node,middleware",Add request throttling middleware,,2026-05-12T14:11:47.534999
+marcus.rivera@acme.com,Marcus Rivera,Backend,slack_answer,,,Making good progress on the rate limiter — should be done by Friday,,2026-05-14T14:11:47.535003
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-06-02T14:11:47.535009
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-06-01T14:11:47.535014
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-06-02T14:11:47.535019
+li.wei@acme.com,Li Wei,API Gateway,slack_answer,,,Rate limiter is 60% done — should integrate cleanly with nginx,,2026-06-02T14:11:47.535023
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-06-02T14:11:47.535029
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-06-02T14:11:47.535033
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-31T14:11:47.535038
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-30T14:11:47.535044
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-31T14:11:47.535048
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-31T14:11:47.535053
+li.wei@acme.com,Li Wei,API Gateway,slack_answer,,,Rate limiter is 60% done — should integrate cleanly with nginx,,2026-05-30T14:11:47.535058
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-29T14:11:47.535063
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-28T14:11:47.535067
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-28T14:11:47.535074
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-28T14:11:47.535080
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-24T14:11:47.535085
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-27T14:11:47.535089
+li.wei@acme.com,Li Wei,API Gateway,slack_answer,,,Rate limiter is 60% done — should integrate cleanly with nginx,,2026-05-26T14:11:47.535096
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-23T14:11:47.535101
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-25T14:11:47.535105
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-23T14:11:47.535110
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-22T14:11:47.535115
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-22T14:11:47.535120
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-21T14:11:47.535125
+li.wei@acme.com,Li Wei,API Gateway,slack_answer,,,Rate limiter is 60% done — should integrate cleanly with nginx,,2026-05-22T14:11:47.535129
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-22T14:11:47.535134
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-20T14:11:47.535138
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-19T14:11:47.535143
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-17T14:11:47.535149
+li.wei@acme.com,Li Wei,API Gateway,commit,api-gateway/src/rate-limiter/,"go,nginx,rate-limiting",Implement request rate limiting at gateway level,,2026-05-16T14:11:47.535153
+sofia.morales@acme.com,Sofia Morales,API Gateway,commit,api-gateway/src/throttle/,"nginx,lua,throttling",Add throttle logic to gateway,,2026-05-16T14:11:47.535158
+li.wei@acme.com,Li Wei,API Gateway,slack_answer,,,Rate limiter is 60% done — should integrate cleanly with nginx,,2026-05-18T14:11:47.535162
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-06-02T14:11:47.535167
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-31T14:11:47.535173
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-28T14:11:47.535181
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-27T14:11:47.535186
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-20T14:11:47.535191
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-18T14:11:47.535199
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-18T14:11:47.535204
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-14T14:11:47.535209
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-10T14:11:47.535214
+tom.walsh@acme.com,Tom Walsh,Backend,commit,backend/src/rate-limiter/,"redis,node",Review rate limiter implementation,,2026-05-05T14:11:47.535218
+tom.walsh@acme.com,Tom Walsh,Backend,slack_answer,,,Hey does anyone know what the API gateway team is working on this sprint?,,2026-05-29T14:11:47.535227
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-06-02T14:11:47.535233
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-31T14:11:47.535238
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-06-01T14:11:47.535244
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-28T14:11:47.535249
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-05-24T14:11:47.535256
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-27T14:11:47.535261
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-05-22T14:11:47.535266
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-22T14:11:47.535271
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-05-17T14:11:47.535277
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-15T14:11:47.535282
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-05-15T14:11:47.535287
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-11T14:11:47.535292
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-05-11T14:11:47.535296
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-07T14:11:47.535304
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-05-08T14:11:47.535309
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-05T14:11:47.535314
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-05-04T14:11:47.535319
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-05-02T14:11:47.535324
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-04-30T14:11:47.535329
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-04-29T14:11:47.535333
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-04-26T14:11:47.535338
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-04-22T14:11:47.535343
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-04-19T14:11:47.535348
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-04-17T14:11:47.535353
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-04-14T14:11:47.535358
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-04-16T14:11:47.535363
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-04-11T14:11:47.535368
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-04-09T14:11:47.535374
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-04-10T14:11:47.535379
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-04-06T14:11:47.535384
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-04-04T14:11:47.535388
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-04-04T14:11:47.535393
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-03-31T14:11:47.535399
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-03-30T14:11:47.535406
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-03-27T14:11:47.535411
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-03-25T14:11:47.535416
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-03-23T14:11:47.535425
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-03-23T14:11:47.535430
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-03-17T14:11:47.535435
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-03-17T14:11:47.535440
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-03-13T14:11:47.535445
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-03-14T14:11:47.535450
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-03-12T14:11:47.535455
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-03-08T14:11:47.535460
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/ingestion/,"python,kafka,spark",Update ingestion pipeline,,2026-03-07T14:11:47.535465
+raj.patel@acme.com,Raj Patel,Data,commit,data-pipeline/transforms/,"python,pandas,airflow",Add data transforms,,2026-03-04T14:11:47.535470
