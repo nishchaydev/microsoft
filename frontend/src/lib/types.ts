@@ -52,6 +52,7 @@ export interface Risk {
   recommendation: string;
   is_resolved: boolean;
   computed_at: string;
+  intervention_payload?: any;
 }
 
 export interface KnowledgeArea {

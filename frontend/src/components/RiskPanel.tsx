@@ -86,6 +86,33 @@ export function RiskPanel({ risks, loading, onResolve }: Props) {
                 {risk.recommendation}
               </p>
 
+              {risk.intervention_payload && (
+                <div className="mt-3 mb-3 p-3 bg-[var(--surface-sunken)] border border-[var(--border)] rounded-md">
+                  <div className="flex items-center gap-2 mb-2">
+                    <span className="text-xs">🤖</span>
+                    <span className="text-xs font-semibold text-brand-600 dark:text-brand-400">Agent Action Initiated</span>
+                  </div>
+                  {risk.intervention_payload.type === "auto_wiki" && (
+                    <div>
+                      <p className="text-xs font-medium text-[var(--text)] mb-1">Generated: {risk.intervention_payload.title}</p>
+                      <p className="text-xs text-[var(--text-muted)] line-clamp-3 mb-2">{risk.intervention_payload.content}</p>
+                      <button className="text-xs bg-brand-500 text-white px-2 py-1 rounded hover:bg-brand-600 transition">
+                        Review & Publish Guide
+                      </button>
+                    </div>
+                  )}
+                  {risk.intervention_payload.type === "slack_sync" && (
+                    <div>
+                      <p className="text-xs font-medium text-[var(--text)] mb-1">Drafted to {risk.intervention_payload.channel_name}</p>
+                      <p className="text-xs text-[var(--text-muted)] line-clamp-3 mb-2">{risk.intervention_payload.message}</p>
+                      <button className="text-xs bg-[#4A154B] text-white px-2 py-1 rounded hover:bg-[#3b113b] transition">
+                        Send via Slack
+                      </button>
+                    </div>
+                  )}
+                </div>
+              )}
+
               <button
                 onClick={() => onResolve(risk.id)}
                 className="text-xs text-[var(--text-subtle)] hover:text-[var(--text-muted)] transition"

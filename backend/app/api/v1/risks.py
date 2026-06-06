@@ -39,6 +39,7 @@ async def list_risks(
                 "recommendation": r.recommendation,
                 "is_resolved": r.is_resolved,
                 "computed_at": r.computed_at.isoformat(),
+                "intervention_payload": r.intervention_payload,
             }
             for r in risks
         ],

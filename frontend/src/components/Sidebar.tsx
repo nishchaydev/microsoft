@@ -5,9 +5,11 @@ import { usePathname } from "next/navigation";
 import { clsx } from "clsx";
 
 const NAV = [
-  { href: "/", label: "Dashboard", icon: "⬡" },
+  { href: "/dashboard", label: "Dashboard", icon: "⬡" },
   { href: "/risks", label: "Risks", icon: "⚠" },
   { href: "/people", label: "People", icon: "◎" },
+  { href: "/decisions", label: "Decisions", icon: "⌘" },
+  { href: "/analytics", label: "Analytics", icon: "◱" },
 ];
 
 export function Sidebar() {

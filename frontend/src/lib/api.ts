@@ -62,10 +62,23 @@ export const api = {
       return fetch(`${BASE}/api/v1/ingest/csv`, { method: "POST", body: form }).then((r) => r.json());
     },
 
-    getJob: (jobId: string) => apiFetch(`/ingest/jobs/${jobId}`),
+    getJob: (jobId: string): Promise<{ id: string; status: string; records_count: number; error_message?: string }> => 
+      apiFetch(`/ingest/jobs/${jobId}`),
   },
 
   agents: {
     runAll: () => apiFetch("/agents/run", { method: "POST" }),
+  },
+
+  decisions: {
+    uploadMeeting: (title: string, transcript: string): Promise<{ status: string; meeting_id: string; decisions_extracted: number; tasks_extracted: number }> =>
+      apiFetch("/decisions/meetings/upload", {
+        method: "POST",
+        body: JSON.stringify({ title, transcript }),
+      }),
+    listDecisions: (): Promise<{ decisions: any[] }> => apiFetch("/decisions/decisions"),
+    listTasks: (): Promise<{ tasks: any[] }> => apiFetch("/decisions/tasks"),
+    updateTaskStatus: (taskId: string, status: string): Promise<{ status: string }> =>
+      apiFetch(`/decisions/tasks/${taskId}/status?status=${status}`, { method: "PATCH" }),
   },
 };

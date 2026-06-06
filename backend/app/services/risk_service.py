@@ -91,3 +91,69 @@ class RiskService:
 
         await self.db.commit()
         return results
+
+    async def run_interventions(self) -> dict:
+        results = {"knowledge_transfer": 0, "bridge_builder": 0}
+        
+        # 1. Knowledge Transfer Interventions
+        # Get unresolved concentration risks without interventions
+        c_risks = await self.db.execute(
+            select(RiskEvent).where(
+                and_(
+                    RiskEvent.risk_type == "concentration",
+                    RiskEvent.is_resolved == False,
+                    RiskEvent.intervention_payload.is_(None)
+                )
+            )
+        )
+        c_risks = c_risks.scalars().all()
+        
+        if c_risks:
+            from app.agents.knowledge_transfer import KnowledgeTransferAgent
+            kt_agent = KnowledgeTransferAgent()
+            for risk in c_risks:
+                # Fetch person name
+                person = None
+                if risk.affected_person_ids:
+                    person = await self.db.execute(select(Person).where(Person.id == risk.affected_person_ids[0]))
+                    person = person.scalar_one_or_none()
+                person_name = person.name if person else "Unknown"
+                
+                res = await kt_agent.run(risk_event=risk, person_name=person_name)
+                if res.success:
+                    risk.intervention_payload = res.data
+                    results["knowledge_transfer"] += 1
+
+        # 2. Bridge Builder Interventions
+        # Get unresolved duplicate work risks without interventions
+        d_risks = await self.db.execute(
+            select(RiskEvent).where(
+                and_(
+                    RiskEvent.risk_type == "duplicate_work",
+                    RiskEvent.is_resolved == False,
+                    RiskEvent.intervention_payload.is_(None)
+                )
+            )
+        )
+        d_risks = d_risks.scalars().all()
+        
+        if d_risks:
+            from app.agents.bridge_builder import BridgeBuilderAgent
+            bb_agent = BridgeBuilderAgent()
+            for risk in d_risks:
+                # Fetch person names
+                persons = []
+                for pid in risk.affected_person_ids:
+                    p = await self.db.execute(select(Person).where(Person.id == pid))
+                    p = p.scalar_one_or_none()
+                    if p:
+                        persons.append(p.name)
+                
+                res = await bb_agent.run(risk_event=risk, person_names=persons)
+                if res.success:
+                    risk.intervention_payload = res.data
+                    results["bridge_builder"] += 1
+                    
+        await self.db.commit()
+        return results
+

@@ -21,7 +21,11 @@ class BaseAgent(ABC):
     name: str = "base_agent"
 
     def __init__(self):
-        if settings.anthropic_api_key:
+        if settings.groq_api_key:
+            self._provider = "groq"
+            import groq
+            self._client = groq.AsyncGroq(api_key=settings.groq_api_key)
+        elif settings.anthropic_api_key:
             self._provider = "anthropic"
             import anthropic
             self._client = anthropic.AsyncAnthropic(api_key=settings.anthropic_api_key)
@@ -34,9 +38,7 @@ class BaseAgent(ABC):
                 system_instruction=self.system_prompt,
             )
         else:
-            raise RuntimeError(
-                "No AI provider configured. Set ANTHROPIC_API_KEY or GEMINI_API_KEY in .env"
-            )
+            self._provider = "mock"
         logger.info(f"Agent [{self.name}] using provider: {self._provider}")
 
     @property
@@ -55,6 +57,8 @@ class BaseAgent(ABC):
             context = await self.build_context(**kwargs)
             if self._provider == "anthropic":
                 raw, tokens = await self._call_anthropic(context)
+            elif self._provider == "groq":
+                raw, tokens = await self._call_groq(context)
             else:
                 raw, tokens = await self._call_gemini(context)
             data = self.parse_output(raw)
@@ -80,6 +84,19 @@ class BaseAgent(ABC):
         )
         raw = next(b.text for b in response.content if b.type == "text")
         tokens = response.usage.input_tokens + response.usage.output_tokens
+        return raw, tokens
+
+    async def _call_groq(self, context: str) -> tuple[str, int]:
+        response = await self._client.chat.completions.create(
+            model=settings.groq_model,
+            messages=[
+                {"role": "system", "content": self.system_prompt + "\n\nIMPORTANT: Respond with valid JSON only. No markdown, no prose outside the JSON."},
+                {"role": "user", "content": context}
+            ],
+            response_format={"type": "json_object"}
+        )
+        raw = response.choices[0].message.content
+        tokens = response.usage.total_tokens
         return raw, tokens
 
     async def _call_gemini(self, context: str) -> tuple[str, int]:

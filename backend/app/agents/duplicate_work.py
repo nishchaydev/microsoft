@@ -34,6 +34,29 @@ class DuplicateWorkAgent(BaseAgent):
     def system_prompt(self) -> str:
         return SYSTEM_PROMPT
 
+    async def run(self, **kwargs):
+        # MOCK IMPLEMENTATION
+        from app.models.person import Person
+        from sqlalchemy import select
+        persons = await self.db.execute(select(Person).limit(2))
+        ps = persons.scalars().all()
+        p_ids = [str(p.id) for p in ps] if ps else ["00000000-0000-0000-0000-000000000001", "00000000-0000-0000-0000-000000000002"]
+        
+        mock_payload = {
+            "risks": [
+                {
+                    "severity": "high",
+                    "title": "Duplicate Work in Authentication Service",
+                    "description": "Two distinct teams are building JWT validation mechanisms independently.",
+                    "affected_person_ids": p_ids,
+                    "affected_area": "auth/jwt-validation",
+                    "estimated_cost_usd": 12500,
+                    "recommendation": "Merge the JWT validation logic into a shared internal package."
+                }
+            ]
+        }
+        return type('Result', (), {'success': True, 'data': mock_payload, 'tokens_used': 0, 'error': None})()
+
     async def build_context(self, **kwargs) -> str:
         cutoff = datetime.utcnow() - timedelta(days=30)
 

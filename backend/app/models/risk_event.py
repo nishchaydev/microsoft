@@ -25,6 +25,7 @@ class RiskEvent(Base):
     resolved_at: Mapped[datetime | None] = mapped_column()
     resolved_by: Mapped[uuid.UUID | None] = mapped_column(UUID(as_uuid=True), ForeignKey("people.id"))
     agent_raw_output: Mapped[dict | None] = mapped_column(JSONB)
+    intervention_payload: Mapped[dict | None] = mapped_column(JSONB)
     computed_at: Mapped[datetime] = mapped_column(default=datetime.utcnow)
 
 

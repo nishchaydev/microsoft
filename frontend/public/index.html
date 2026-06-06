@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Coworker OS — Decision Intelligence + Knowledge Intelligence</title>
+  <meta name="description" content="AI Coworker OS: The first Decision & Knowledge Operating System for enterprises. No Decision Forgotten. No Task Lost. No Knowledge Lost." />
+  <meta property="og:title" content="AI Coworker OS" />
+  <meta property="og:description" content="Transform Decisions Into Execution. Transform Knowledge Into Organizational Intelligence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ==================== CANVAS BACKGROUND ==================== -->
+<canvas id="bgCanvas"></canvas>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <div class="logo-icon">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <circle cx="14" cy="14" r="13" stroke="url(#lg1)" stroke-width="1.5"/>
+          <circle cx="14" cy="14" r="6" fill="url(#lg2)" opacity="0.8"/>
+          <path d="M14 1 L14 6 M14 22 L14 27 M1 14 L6 14 M22 14 L27 14" stroke="url(#lg1)" stroke-width="1.5" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="28" y2="28">
+              <stop offset="0%" stop-color="#60a5fa"/>
+              <stop offset="100%" stop-color="#a855f7"/>
+            </linearGradient>
+            <linearGradient id="lg2" x1="0" y1="0" x2="28" y2="28">
+              <stop offset="0%" stop-color="#3b82f6"/>
+              <stop offset="100%" stop-color="#8b5cf6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span class="logo-text">AI Coworker <span class="logo-os">OS</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#coworker">AI Coworker</a></li>
+      <li><a href="#shadowmap">ShadowMap</a></li>
+      <li><a href="#brain">Org Brain</a></li>
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#security">Security</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="/dashboard" class="btn-primary">Launch App</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="home">
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-glow glow-1"></div>
+  <div class="hero-glow glow-2"></div>
+  <div class="hero-glow glow-3"></div>
+
+  <div class="container">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      Microsoft Build AI Hackathon 2025 · AI at Work Track
+    </div>
+
+    <h1 class="hero-title">
+      Transform Decisions<br />
+      <span class="gradient-text">Into Execution.</span><br />
+      Transform Knowledge Into<br />
+      <span class="gradient-text-purple">Organizational Intelligence.</span>
+    </h1>
+
+    <p class="hero-sub">
+      AI Coworker OS continuously remembers decisions, validates execution,<br class="hide-mobile" />
+      maps expertise, detects knowledge risks, and keeps teams aligned<br class="hide-mobile" />
+      throughout the <em>entire</em> project lifecycle.
+    </p>
+
+    <div class="hero-tagline">
+      "No Decision Forgotten. &nbsp;No Task Lost. &nbsp;No Knowledge Lost."
+    </div>
+
+    <div class="hero-cta">
+      <a href="/dashboard" class="btn-hero-primary" id="demo-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 3l14 9-14 9V3z" fill="currentColor"/></svg>
+        Launch App
+      </a>
+      <a href="#architecture" class="btn-hero-secondary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+        View Architecture
+      </a>
+    </div>
+
+    <!-- Live Metrics -->
+    <div class="hero-metrics">
+      <div class="metric-card" style="--delay: 0s">
+        <div class="metric-value counter" data-target="92">0</div>
+        <div class="metric-unit">%</div>
+        <div class="metric-label">Decision Compliance</div>
+        <div class="metric-bar"><div class="metric-fill" style="--pct: 92%"></div></div>
+      </div>
+      <div class="metric-card" style="--delay: 0.1s">
+        <div class="metric-value counter" data-target="87">0</div>
+        <div class="metric-unit">%</div>
+        <div class="metric-label">Knowledge Coverage</div>
+        <div class="metric-bar"><div class="metric-fill" style="--pct: 87%; --color: #a855f7"></div></div>
+      </div>
+      <div class="metric-card" style="--delay: 0.2s">
+        <div class="metric-value counter" data-target="42">0</div>
+        <div class="metric-unit"></div>
+        <div class="metric-label">Ownership Risks Detected</div>
+        <div class="metric-bar"><div class="metric-fill" style="--pct: 42%; --color: #f59e0b"></div></div>
+      </div>
+      <div class="metric-card" style="--delay: 0.3s">
+        <div class="metric-value counter" data-target="15">0</div>
+        <div class="metric-unit"></div>
+        <div class="metric-label">Duplicate Work Alerts</div>
+        <div class="metric-bar"><div class="metric-fill" style="--pct: 15%; --color: #ef4444"></div></div>
+      </div>
+      <div class="metric-card" style="--delay: 0.4s">
+        <div class="metric-value counter" data-target="1200">0</div>
+        <div class="metric-unit">+</div>
+        <div class="metric-label">Decisions Tracked</div>
+        <div class="metric-bar"><div class="metric-fill" style="--pct: 100%; --color: #10b981"></div></div>
+      </div>
+    </div>
+
+    <!-- Trusted By -->
+    <div class="trusted-by">
+      <span class="trusted-label">Built for the Microsoft Build AI Hackathon</span>
+      <div class="trusted-logos">
+        <div class="trust-badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="1" y="1" width="10" height="10" fill="#f25022"/><rect x="13" y="1" width="10" height="10" fill="#7fba00"/><rect x="1" y="13" width="10" height="10" fill="#00a4ef"/><rect x="13" y="13" width="10" height="10" fill="#ffb900"/></svg>
+          Microsoft Azure
+        </div>
+        <div class="trust-badge">GPT-4o</div>
+        <div class="trust-badge">LangGraph</div>
+        <div class="trust-badge">Neo4j</div>
+        <div class="trust-badge">Qdrant</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- ==================== PROBLEM ==================== -->
+<section class="section problem-section" id="problem">
+  <div class="container">
+    <div class="section-badge">The Root Problem</div>
+    <h2 class="section-title">Organizations Track <span class="gradient-text">Work</span>.<br />They Don't Track What <span class="gradient-text-purple">Matters</span>.</h2>
+    <p class="section-sub">Every enterprise has task managers, meeting tools, and documentation systems. Yet critical decisions vanish, knowledge fragments, and teams duplicate effort — every single day.</p>
+
+    <div class="problem-grid">
+      <div class="problem-card critical">
+        <div class="problem-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Decisions Get Forgotten</h3>
+        <p>A meeting decides JDK 8. A developer uses JDK 14. Nobody catches it until production breaks.</p>
+        <div class="problem-stat">74% of decisions made in meetings are never formally documented</div>
+      </div>
+      <div class="problem-card warning">
+        <div class="problem-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75M9 7a4 4 0 110 8 4 4 0 010-8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Knowledge Leaves With Employees</h3>
+        <p>When an expert leaves, they take institutional knowledge that took years to build. There's no system to capture it.</p>
+        <div class="problem-stat">$47M average cost of knowledge loss per 1000-employee organization</div>
+      </div>
+      <div class="problem-card danger">
+        <div class="problem-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z" stroke="currentColor" stroke-width="1.5"/><path d="M13 2v7h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Teams Duplicate Work</h3>
+        <p>Two teams solve the same problem, spending 40% more engineering hours on redundant solutions.</p>
+        <div class="problem-stat">31% of enterprise work is duplicated across teams</div>
+      </div>
+      <div class="problem-card warning">
+        <div class="problem-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Managers Constantly Follow Up</h3>
+        <p>Without automated compliance tracking, managers spend 35% of their time on status updates instead of actual leadership.</p>
+        <div class="problem-stat">35% of manager time wasted on status meetings</div>
+      </div>
+      <div class="problem-card critical">
+        <div class="problem-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>No Execution Compliance</h3>
+        <p>Agreed-upon architecture decisions, security standards, and coding conventions are violated silently — creating massive technical debt.</p>
+        <div class="problem-stat">60% of technical debt stems from ignored architectural decisions</div>
+      </div>
+      <div class="problem-card danger">
+        <div class="problem-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Expertise Is Invisible</h3>
+        <p>Organizations don't know who understands what. Critical expertise lives in people's heads with no map, no backup, no transfer plan.</p>
+        <div class="problem-stat">83% of orgs have no formal expertise mapping system</div>
+      </div>
+    </div>
+
+    <!-- The Gap Visualization -->
+    <div class="gap-visual">
+      <h3 class="gap-title">The Tools Enterprises Use vs. What They Actually Need</h3>
+      <div class="gap-comparison">
+        <div class="gap-col gap-have">
+          <div class="gap-col-title">What They Have</div>
+          <div class="gap-item">📅 Meeting Recorders</div>
+          <div class="gap-item">✅ Task Managers</div>
+          <div class="gap-item">📄 Documentation Tools</div>
+          <div class="gap-item">💬 Chat Platforms</div>
+          <div class="gap-item">📊 BI Dashboards</div>
+        </div>
+        <div class="gap-arrow">
+          <div class="gap-arrow-line"></div>
+          <div class="gap-arrow-label">AI Coworker OS<br/>fills this gap</div>
+        </div>
+        <div class="gap-col gap-need">
+          <div class="gap-col-title">What They Need</div>
+          <div class="gap-item need">🧠 Decision Memory Engine</div>
+          <div class="gap-item need">🔍 Execution Validation</div>
+          <div class="gap-item need">🗺️ Expertise Mapping</div>
+          <div class="gap-item need">⚠️ Knowledge Risk Detection</div>
+          <div class="gap-item need">🔗 Organizational Brain</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== AI COWORKER ==================== -->
+<section class="section coworker-section" id="coworker">
+  <div class="section-glow glow-blue"></div>
+  <div class="container">
+    <div class="part-label">Part 1 of 2</div>
+    <div class="section-badge blue">AI Coworker</div>
+    <h2 class="section-title">No Decision Forgotten.<br /><span class="gradient-text">No Task Lost.</span></h2>
+    <p class="section-sub">The AI listens to meetings, extracts decisions, creates tasks, monitors execution, validates implementation, and keeps everyone aligned — automatically.</p>
+
+    <!-- Workflow Animation -->
+    <div class="workflow-container">
+      <div class="workflow-step" data-step="1">
+        <div class="ws-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75M9 7a4 4 0 110 8 4 4 0 010-8z" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <div class="ws-label">Meeting</div>
+      </div>
+      <div class="workflow-arrow"><div class="wa-line"></div><div class="wa-dot"></div></div>
+      <div class="workflow-step" data-step="2">
+        <div class="ws-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <div class="ws-label">Decision</div>
+      </div>
+      <div class="workflow-arrow"><div class="wa-line"></div><div class="wa-dot"></div></div>
+      <div class="workflow-step" data-step="3">
+        <div class="ws-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <div class="ws-label">Task</div>
+      </div>
+      <div class="workflow-arrow"><div class="wa-line"></div><div class="wa-dot"></div></div>
+      <div class="workflow-step" data-step="4">
+        <div class="ws-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <div class="ws-label">Execution</div>
+      </div>
+      <div class="workflow-arrow"><div class="wa-line"></div><div class="wa-dot"></div></div>
+      <div class="workflow-step active" data-step="5">
+        <div class="ws-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <div class="ws-label">Validation</div>
+      </div>
+      <div class="workflow-arrow"><div class="wa-line"></div><div class="wa-dot"></div></div>
+      <div class="workflow-step" data-step="6">
+        <div class="ws-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="ws-label">Progress</div>
+      </div>
+      <div class="workflow-arrow"><div class="wa-line"></div><div class="wa-dot"></div></div>
+      <div class="workflow-step" data-step="7">
+        <div class="ws-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="ws-label">Alignment</div>
+      </div>
+    </div>
+
+    <!-- Feature Cards -->
+    <div class="features-grid">
+
+      <!-- Decision Memory Engine -->
+      <div class="feature-card glass-card">
+        <div class="fc-header">
+          <div class="fc-icon blue">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor" opacity="0.8"/></svg>
+          </div>
+          <h3>Decision Memory Engine</h3>
+          <span class="fc-badge">Core</span>
+        </div>
+        <p>Permanently stores every organizational decision with full context — who decided, why, when, what constraints apply, and what it impacts.</p>
+        <div class="fc-stores">
+          <div class="store-tag">Decisions</div>
+          <div class="store-tag">Deadlines</div>
+          <div class="store-tag">Requirements</div>
+          <div class="store-tag">Ownership</div>
+          <div class="store-tag">Rationale</div>
+          <div class="store-tag">Impact</div>
+        </div>
+        <!-- Live Example -->
+        <div class="fc-example">
+          <div class="ex-title">Live AI Example</div>
+          <div class="ex-terminal">
+            <div class="ex-line meeting">📋 Meeting: "Use JDK 8 for all services"</div>
+            <div class="ex-line code">💻 Developer: Commits with JDK 14 runtime</div>
+            <div class="ex-line alert">🚨 AI Alert: Decision Violation Detected!</div>
+            <div class="ex-line rec">💡 Recommendation: Revert to JDK 8 per meeting #47</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decision Validation Center -->
+      <div class="feature-card glass-card">
+        <div class="fc-header">
+          <div class="fc-icon purple">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Decision Validation Center</h3>
+          <span class="fc-badge">Real-time</span>
+        </div>
+        <p>Continuously monitors implementation against decisions. Detects violations before they become production incidents.</p>
+        <div class="violation-types">
+          <div class="vt-item red"><span class="vt-dot red"></span> Technology Violations</div>
+          <div class="vt-item orange"><span class="vt-dot orange"></span> Security Violations</div>
+          <div class="vt-item yellow"><span class="vt-dot yellow"></span> Deadline Violations</div>
+          <div class="vt-item blue"><span class="vt-dot blue"></span> Process Violations</div>
+        </div>
+        <div class="compliance-meter">
+          <div class="cm-label">Overall Compliance Score</div>
+          <div class="cm-bar">
+            <div class="cm-fill" style="width: 92%"></div>
+            <span class="cm-val">92%</span>
+          </div>
+          <div class="cm-risk">Risk Level: <span class="risk-low">LOW</span></div>
+        </div>
+      </div>
+
+      <!-- Meeting Intelligence -->
+      <div class="feature-card glass-card">
+        <div class="fc-header">
+          <div class="fc-icon green">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M3 8a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Meeting Intelligence</h3>
+          <span class="fc-badge">Azure AI</span>
+        </div>
+        <p>Upload any meeting recording or transcript. AI extracts decisions, action items, deadlines, and owners — instantly.</p>
+        <div class="meeting-pipeline">
+          <div class="mp-step">
+            <div class="mp-num">1</div>
+            <div class="mp-text">Upload Meeting</div>
+          </div>
+          <div class="mp-arrow">→</div>
+          <div class="mp-step">
+            <div class="mp-num">2</div>
+            <div class="mp-text">AI Transcript</div>
+          </div>
+          <div class="mp-arrow">→</div>
+          <div class="mp-step">
+            <div class="mp-num">3</div>
+            <div class="mp-text">Extract Decisions</div>
+          </div>
+          <div class="mp-arrow">→</div>
+          <div class="mp-step">
+            <div class="mp-num">4</div>
+            <div class="mp-text">Generate Tasks</div>
+          </div>
+        </div>
+        <div class="meeting-stats">
+          <div class="mst"><span>47</span> Meetings Processed</div>
+          <div class="mst"><span>312</span> Decisions Extracted</div>
+          <div class="mst"><span>891</span> Tasks Generated</div>
+        </div>
+      </div>
+
+      <!-- Task Intelligence -->
+      <div class="feature-card glass-card">
+        <div class="fc-header">
+          <div class="fc-icon amber">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Task Intelligence</h3>
+          <span class="fc-badge">Kanban</span>
+        </div>
+        <p>AI-powered Kanban where every task traces back to a decision. No orphaned tasks. No lost context.</p>
+        <div class="kanban-mini">
+          <div class="kb-col">
+            <div class="kb-col-title">Backlog</div>
+            <div class="kb-card">API Gateway Design</div>
+            <div class="kb-card">DB Schema v2</div>
+          </div>
+          <div class="kb-col">
+            <div class="kb-col-title in-prog">In Progress</div>
+            <div class="kb-card active">Auth Module <span class="kb-badge">!Decision</span></div>
+            <div class="kb-card active">Payment API</div>
+          </div>
+          <div class="kb-col">
+            <div class="kb-col-title done">Done</div>
+            <div class="kb-card done-card">✓ User Service</div>
+            <div class="kb-card done-card">✓ CI Pipeline</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Project Auditor -->
+      <div class="feature-card glass-card span-2">
+        <div class="fc-header">
+          <div class="fc-icon red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>AI Project Auditor</h3>
+          <span class="fc-badge">Intelligence</span>
+        </div>
+        <p>Holistic project health monitoring. Identifies blocked tasks, compliance gaps, ownership conflicts, and provides AI-powered recommendations.</p>
+        <div class="auditor-grid">
+          <div class="audit-metric">
+            <div class="audit-circle" style="--score: 88; --color: #10b981">
+              <svg viewBox="0 0 36 36"><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#1e293b" stroke-width="2"/><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="88, 100" stroke-linecap="round"/></svg>
+              <span>88</span>
+            </div>
+            <div class="audit-label">Health Score</div>
+          </div>
+          <div class="audit-metric">
+            <div class="audit-circle" style="--score: 23; --color: #ef4444">
+              <svg viewBox="0 0 36 36"><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#1e293b" stroke-width="2"/><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="23, 100" stroke-linecap="round"/></svg>
+              <span>23%</span>
+            </div>
+            <div class="audit-label">Blocked Tasks</div>
+          </div>
+          <div class="audit-metric">
+            <div class="audit-circle" style="--score: 92; --color: #3b82f6">
+              <svg viewBox="0 0 36 36"><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#1e293b" stroke-width="2"/><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="92, 100" stroke-linecap="round"/></svg>
+              <span>92%</span>
+            </div>
+            <div class="audit-label">Compliance Rate</div>
+          </div>
+          <div class="audit-metric">
+            <div class="audit-circle" style="--score: 67; --color: #a855f7">
+              <svg viewBox="0 0 36 36"><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#1e293b" stroke-width="2"/><path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="67, 100" stroke-linecap="round"/></svg>
+              <span>67%</span>
+            </div>
+            <div class="audit-label">Risk Score</div>
+          </div>
+        </div>
+        <div class="audit-recommendations">
+          <div class="ar-title">🤖 AI Recommendations</div>
+          <div class="ar-item warning-rec">⚠️ Auth module violates encryption decision from Meeting #23. Review required.</div>
+          <div class="ar-item info-rec">ℹ️ 3 tasks are deadline-critical this week. Suggest reassigning from Priya to Rohan.</div>
+          <div class="ar-item success-rec">✅ API Gateway implementation matches architectural decision. No violations found.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SHADOWMAP ==================== -->
+<section class="section shadowmap-section" id="shadowmap">
+  <div class="section-glow glow-purple"></div>
+  <div class="container">
+    <div class="part-label">Part 2 of 2</div>
+    <div class="section-badge purple">ShadowMap</div>
+    <h2 class="section-title">The Organizational<br /><span class="gradient-text-purple">Knowledge Graph</span></h2>
+    <p class="section-sub">Organizations don't know who understands what. ShadowMap continuously maps expertise, detects knowledge risks, and creates a living organizational intelligence layer.</p>
+
+    <div class="features-grid shadow-grid">
+
+      <!-- Knowledge Concentration Risk -->
+      <div class="feature-card glass-card purple-card">
+        <div class="fc-header">
+          <div class="fc-icon purple">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Knowledge Concentration Risk</h3>
+          <span class="fc-badge danger-badge">Critical</span>
+        </div>
+        <p>Detects dangerous single-person knowledge dependencies before they become organizational vulnerabilities.</p>
+        <div class="bus-factor-display">
+          <div class="bf-person critical-person">
+            <div class="bf-avatar">SR</div>
+            <div class="bf-info">
+              <div class="bf-name">Sanjay Rao</div>
+              <div class="bf-role">Payment Gateway Architect</div>
+              <div class="bf-warning">⚠️ Bus Factor: 1 — CRITICAL</div>
+            </div>
+          </div>
+          <div class="bf-person warning-person">
+            <div class="bf-avatar">PM</div>
+            <div class="bf-info">
+              <div class="bf-name">Priya Mehta</div>
+              <div class="bf-role">Auth System Lead</div>
+              <div class="bf-warning warn">⚠️ Bus Factor: 2 — HIGH RISK</div>
+            </div>
+          </div>
+        </div>
+        <div class="risk-recovery">Recovery Risk: <span class="risk-high">HIGH</span> · 6-8 weeks to fill gap</div>
+      </div>
+
+      <!-- Duplicate Work Detection -->
+      <div class="feature-card glass-card">
+        <div class="fc-header">
+          <div class="fc-icon amber">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Duplicate Work Detection</h3>
+          <span class="fc-badge">Semantic AI</span>
+        </div>
+        <p>Uses vector embeddings and semantic similarity to detect when two teams are solving the same problem — before resources are wasted.</p>
+        <div class="duplicate-alert">
+          <div class="dup-teams">
+            <div class="dup-team">
+              <div class="dup-team-name">Team Alpha</div>
+              <div class="dup-team-task">"Building notification service with webhook delivery"</div>
+            </div>
+            <div class="dup-similarity">
+              <div class="sim-bar"><div class="sim-fill" style="width: 94%"></div></div>
+              <div class="sim-pct">94% Similar</div>
+            </div>
+            <div class="dup-team">
+              <div class="dup-team-name">Team Beta</div>
+              <div class="dup-team-task">"Developing event notification system with HTTP callbacks"</div>
+            </div>
+          </div>
+          <div class="dup-recommendation">💡 AI: Merge into one team. Estimated savings: 340 engineering hours</div>
+        </div>
+      </div>
+
+      <!-- Knowledge Decay Detection -->
+      <div class="feature-card glass-card">
+        <div class="fc-header">
+          <div class="fc-icon red">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Knowledge Decay Detection</h3>
+          <span class="fc-badge danger-badge">Alert</span>
+        </div>
+        <p>Identifies orphaned systems, abandoned repositories, and inactive owners before critical knowledge is permanently lost.</p>
+        <div class="decay-items">
+          <div class="decay-item critical-decay">
+            <div class="decay-dot red"></div>
+            <div class="decay-info">
+              <div class="decay-name">payment-legacy-service</div>
+              <div class="decay-meta">Last commit: 8 months ago · Owner: Left company</div>
+            </div>
+            <div class="decay-risk">CRITICAL</div>
+          </div>
+          <div class="decay-item warning-decay">
+            <div class="decay-dot orange"></div>
+            <div class="decay-info">
+              <div class="decay-name">auth-v1-module</div>
+              <div class="decay-meta">Last commit: 4 months ago · Owner: On leave</div>
+            </div>
+            <div class="decay-risk warn">HIGH</div>
+          </div>
+          <div class="decay-item ok-decay">
+            <div class="decay-dot green"></div>
+            <div class="decay-info">
+              <div class="decay-name">api-gateway-v3</div>
+              <div class="decay-meta">Last commit: 2 days ago · Owner: Active</div>
+            </div>
+            <div class="decay-risk ok">HEALTHY</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expertise Mapping -->
+      <div class="feature-card glass-card">
+        <div class="fc-header">
+          <div class="fc-icon blue">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M6 20v-2a4 4 0 014-4h4a4 4 0 014 4v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Expertise Mapping</h3>
+          <span class="fc-badge">Live Graph</span>
+        </div>
+        <p>Creates a living map of who knows what across every project, repository, system, and service in the organization.</p>
+        <div class="expertise-tags-container">
+          <div class="person-expertise">
+            <div class="pe-name">Arjun Kumar</div>
+            <div class="pe-tags">
+              <span class="exp-tag high">Kubernetes</span>
+              <span class="exp-tag high">Docker</span>
+              <span class="exp-tag medium">Go</span>
+              <span class="exp-tag low">Python</span>
+            </div>
+          </div>
+          <div class="person-expertise">
+            <div class="pe-name">Meera Patel</div>
+            <div class="pe-tags">
+              <span class="exp-tag high">Machine Learning</span>
+              <span class="exp-tag high">Python</span>
+              <span class="exp-tag medium">Azure ML</span>
+            </div>
+          </div>
+          <div class="person-expertise">
+            <div class="pe-name">Tarun Singh</div>
+            <div class="pe-tags">
+              <span class="exp-tag high">React</span>
+              <span class="exp-tag high">TypeScript</span>
+              <span class="exp-tag medium">Next.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ORGANIZATIONAL BRAIN ==================== -->
+<section class="section brain-section" id="brain">
+  <div class="section-glow glow-mixed"></div>
+  <div class="container">
+    <div class="section-badge gold">Organizational Brain</div>
+    <h2 class="section-title">The Living Knowledge<br /><span class="gradient-text">Graph</span> of Your Organization</h2>
+    <p class="section-sub">Every employee, project, meeting, decision, task, repository, and service — interconnected in one real-time intelligent knowledge graph.</p>
+
+    <!-- Interactive Knowledge Graph Canvas -->
+    <div class="graph-container">
+      <canvas id="knowledgeGraph"></canvas>
+      <div class="graph-legend">
+        <div class="legend-item"><span class="legend-dot green"></span> Employees</div>
+        <div class="legend-item"><span class="legend-dot blue"></span> Projects</div>
+        <div class="legend-item"><span class="legend-dot purple"></span> Decisions</div>
+        <div class="legend-item"><span class="legend-dot amber"></span> Meetings</div>
+        <div class="legend-item"><span class="legend-dot red"></span> Risks</div>
+      </div>
+      <div class="graph-overlay">
+        <div class="go-stat"><span>247</span> Nodes</div>
+        <div class="go-stat"><span>1,834</span> Connections</div>
+        <div class="go-stat"><span>Real-time</span> Updates</div>
+      </div>
+    </div>
+
+    <!-- Node Types -->
+    <div class="node-types">
+      <div class="nt-card">
+        <div class="nt-icon" style="background: rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.3)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#10b981" stroke-width="1.5"/><path d="M6 20v-2a4 4 0 014-4h4a4 4 0 014 4v2" stroke="#10b981" stroke-width="1.5"/></svg>
+        </div>
+        <div class="nt-label">Employees</div>
+        <div class="nt-count">84 nodes</div>
+      </div>
+      <div class="nt-card">
+        <div class="nt-icon" style="background: rgba(59, 130, 246, 0.15); border-color: rgba(59, 130, 246, 0.3)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1" stroke="#3b82f6" stroke-width="1.5"/><rect x="14" y="3" width="7" height="7" rx="1" stroke="#3b82f6" stroke-width="1.5"/><rect x="3" y="14" width="7" height="7" rx="1" stroke="#3b82f6" stroke-width="1.5"/><rect x="14" y="14" width="7" height="7" rx="1" stroke="#3b82f6" stroke-width="1.5"/></svg>
+        </div>
+        <div class="nt-label">Projects</div>
+        <div class="nt-count">32 nodes</div>
+      </div>
+      <div class="nt-card">
+        <div class="nt-icon" style="background: rgba(168, 85, 247, 0.15); border-color: rgba(168, 85, 247, 0.3)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" stroke="#a855f7" stroke-width="1.5"/></svg>
+        </div>
+        <div class="nt-label">Decisions</div>
+        <div class="nt-count">312 nodes</div>
+      </div>
+      <div class="nt-card">
+        <div class="nt-icon" style="background: rgba(245, 158, 11, 0.15); border-color: rgba(245, 158, 11, 0.3)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75M9 7a4 4 0 110 8 4 4 0 010-8z" stroke="#f59e0b" stroke-width="1.5"/></svg>
+        </div>
+        <div class="nt-label">Meetings</div>
+        <div class="nt-count">47 nodes</div>
+      </div>
+      <div class="nt-card">
+        <div class="nt-icon" style="background: rgba(239, 68, 68, 0.15); border-color: rgba(239, 68, 68, 0.3)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 3h5l3 3v6H3V3z" stroke="#ef4444" stroke-width="1.5"/><path d="M10 3h5l3 3v6h-8V3z" stroke="#ef4444" stroke-width="1.5" opacity="0.5"/></svg>
+        </div>
+        <div class="nt-label">Repositories</div>
+        <div class="nt-count">58 nodes</div>
+      </div>
+      <div class="nt-card">
+        <div class="nt-icon" style="background: rgba(20, 184, 166, 0.15); border-color: rgba(20, 184, 166, 0.3)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="#14b8a6" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div class="nt-label">Services</div>
+        <div class="nt-count">31 nodes</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DECISIONOS ==================== -->
+<section class="section decisionos-section" id="decisionos">
+  <div class="container">
+    <div class="section-badge gold">DecisionOS</div>
+    <h2 class="section-title">The Future Vision:<br /><span class="gradient-text">Self-Learning</span> Organizations</h2>
+    <p class="section-sub">Every decision becomes institutional knowledge. Every execution becomes a validated pattern. Organizations evolve from reactive to self-learning.</p>
+
+    <div class="decisionos-flow">
+      <div class="dos-step">
+        <div class="dos-num">01</div>
+        <div class="dos-icon">📋</div>
+        <div class="dos-label">Decision Created</div>
+        <div class="dos-desc">AI captures decision with full context from any source</div>
+      </div>
+      <div class="dos-connector"><div class="dos-line"></div></div>
+      <div class="dos-step">
+        <div class="dos-num">02</div>
+        <div class="dos-icon">💾</div>
+        <div class="dos-label">Stored</div>
+        <div class="dos-desc">Indexed in vector DB + knowledge graph</div>
+      </div>
+      <div class="dos-connector"><div class="dos-line"></div></div>
+      <div class="dos-step">
+        <div class="dos-num">03</div>
+        <div class="dos-icon">👤</div>
+        <div class="dos-label">Assigned</div>
+        <div class="dos-desc">AI matches best-fit owner based on expertise map</div>
+      </div>
+      <div class="dos-connector"><div class="dos-line"></div></div>
+      <div class="dos-step">
+        <div class="dos-num">04</div>
+        <div class="dos-icon">⚙️</div>
+        <div class="dos-label">Executed</div>
+        <div class="dos-desc">Implementation monitored in real-time</div>
+      </div>
+      <div class="dos-connector"><div class="dos-line"></div></div>
+      <div class="dos-step">
+        <div class="dos-num">05</div>
+        <div class="dos-icon">✅</div>
+        <div class="dos-label">Validated</div>
+        <div class="dos-desc">AI confirms compliance with original decision</div>
+      </div>
+      <div class="dos-connector"><div class="dos-line"></div></div>
+      <div class="dos-step">
+        <div class="dos-num">06</div>
+        <div class="dos-icon">📊</div>
+        <div class="dos-label">Measured</div>
+        <div class="dos-desc">Outcomes tracked and analyzed</div>
+      </div>
+      <div class="dos-connector"><div class="dos-line"></div></div>
+      <div class="dos-step">
+        <div class="dos-num">07</div>
+        <div class="dos-icon">🧠</div>
+        <div class="dos-label">Learned</div>
+        <div class="dos-desc">AI improves future decision recommendations</div>
+      </div>
+      <div class="dos-connector"><div class="dos-line"></div></div>
+      <div class="dos-step highlight-step">
+        <div class="dos-num">08</div>
+        <div class="dos-icon">🏛️</div>
+        <div class="dos-label">Institutionalized</div>
+        <div class="dos-desc">Becomes permanent organizational intelligence</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ARCHITECTURE ==================== -->
+<section class="section architecture-section" id="architecture">
+  <div class="section-glow glow-blue"></div>
+  <div class="container">
+    <div class="section-badge">System Architecture</div>
+    <h2 class="section-title">Enterprise-Grade<br /><span class="gradient-text">AI Infrastructure</span></h2>
+    <p class="section-sub">Built on Azure with a multi-agent orchestration layer, vector memory, and graph intelligence — designed for scale from day one.</p>
+
+    <div class="arch-diagram">
+      <!-- Input Layer -->
+      <div class="arch-layer">
+        <div class="arch-layer-title">INPUT SOURCES</div>
+        <div class="arch-layer-items">
+          <div class="arch-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M3 8a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z" stroke="currentColor" stroke-width="1.5"/></svg>
+            Meetings
+          </div>
+          <div class="arch-item">💬 Slack / Teams</div>
+          <div class="arch-item">📧 Email</div>
+          <div class="arch-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub / GitLab
+          </div>
+          <div class="arch-item">📋 Jira</div>
+          <div class="arch-item">📄 Documents</div>
+          <div class="arch-item">👁️ Observer Agent</div>
+        </div>
+      </div>
+
+      <div class="arch-flow-arrow">↓</div>
+
+      <!-- Ingestion Layer -->
+      <div class="arch-layer ingestion">
+        <div class="arch-layer-title">INGESTION LAYER</div>
+        <div class="arch-layer-items">
+          <div class="arch-item">🎤 Azure Speech-to-Text</div>
+          <div class="arch-item">📝 Text Extraction</div>
+          <div class="arch-item">📄 Document Processing</div>
+          <div class="arch-item">📡 Activity Monitoring</div>
+        </div>
+      </div>
+
+      <div class="arch-flow-arrow">↓</div>
+
+      <!-- AI Agent Layer -->
+      <div class="arch-layer agents">
+        <div class="arch-layer-title">AI AGENT LAYER (LangGraph)</div>
+        <div class="arch-layer-items">
+          <div class="arch-item agent-item">🤖 Meeting Agent</div>
+          <div class="arch-item agent-item">🧠 Decision Agent</div>
+          <div class="arch-item agent-item">✅ Task Agent</div>
+          <div class="arch-item agent-item">🔍 Validation Agent</div>
+          <div class="arch-item agent-item">📚 Knowledge Agent</div>
+          <div class="arch-item agent-item">⚠️ Risk Detection Agent</div>
+          <div class="arch-item agent-item">🔔 Notification Agent</div>
+        </div>
+      </div>
+
+      <div class="arch-flow-arrow">↓</div>
+
+      <!-- Memory Layer -->
+      <div class="arch-layer memory">
+        <div class="arch-layer-title">MEMORY LAYER</div>
+        <div class="arch-layer-items">
+          <div class="arch-item memory-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="1.5"/><path d="M21 12c0 1.66-4.03 3-9 3S3 13.66 3 12" stroke="currentColor" stroke-width="1.5"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" stroke="currentColor" stroke-width="1.5"/></svg>
+            PostgreSQL
+          </div>
+          <div class="arch-item memory-item">🔷 Qdrant (Vector)</div>
+          <div class="arch-item memory-item">🕸️ Neo4j (Graph)</div>
+        </div>
+      </div>
+
+      <div class="arch-flow-arrow">↓</div>
+
+      <!-- Intelligence Layer -->
+      <div class="arch-layer intelligence">
+        <div class="arch-layer-title">INTELLIGENCE LAYER (Azure OpenAI GPT-4o)</div>
+        <div class="arch-layer-items">
+          <div class="arch-item intel-item">Decision Intelligence</div>
+          <div class="arch-item intel-item">Knowledge Intelligence</div>
+          <div class="arch-item intel-item">Risk Intelligence</div>
+          <div class="arch-item intel-item">Execution Intelligence</div>
+          <div class="arch-item intel-item">Compliance Intelligence</div>
+        </div>
+      </div>
+
+      <div class="arch-flow-arrow">↓</div>
+
+      <!-- Output Layer -->
+      <div class="arch-layer output">
+        <div class="arch-layer-title">OUTPUT LAYER</div>
+        <div class="arch-layer-items">
+          <div class="arch-item output-item">📊 Dashboard</div>
+          <div class="arch-item output-item">📈 Analytics</div>
+          <div class="arch-item output-item">🔔 Notifications</div>
+          <div class="arch-item output-item">📑 Reports</div>
+          <div class="arch-item output-item">🔗 Integrations</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tech Stack -->
+    <div class="tech-stack">
+      <h3 class="ts-title">Technology Stack</h3>
+      <div class="ts-grid">
+        <div class="ts-category">
+          <div class="ts-cat-title">Frontend</div>
+          <div class="ts-tags">
+            <span class="ts-tag">Next.js</span>
+            <span class="ts-tag">TypeScript</span>
+            <span class="ts-tag">Tailwind</span>
+            <span class="ts-tag">ShadCN</span>
+          </div>
+        </div>
+        <div class="ts-category">
+          <div class="ts-cat-title">Backend</div>
+          <div class="ts-tags">
+            <span class="ts-tag">FastAPI</span>
+            <span class="ts-tag">Python</span>
+            <span class="ts-tag">LangGraph</span>
+          </div>
+        </div>
+        <div class="ts-category">
+          <div class="ts-cat-title">Databases</div>
+          <div class="ts-tags">
+            <span class="ts-tag">PostgreSQL</span>
+            <span class="ts-tag">Qdrant</span>
+            <span class="ts-tag">Neo4j</span>
+          </div>
+        </div>
+        <div class="ts-category">
+          <div class="ts-cat-title">AI / Azure</div>
+          <div class="ts-tags">
+            <span class="ts-tag">GPT-4o</span>
+            <span class="ts-tag">Azure STT</span>
+            <span class="ts-tag">Azure Cloud</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SECURITY ==================== -->
+<section class="section security-section" id="security">
+  <div class="container">
+    <div class="section-badge">Security & Governance</div>
+    <h2 class="section-title">Enterprise Security<br /><span class="gradient-text">By Design</span></h2>
+    <p class="section-sub">Every byte of organizational knowledge is protected with permission-aware AI, end-to-end encryption, and granular role-based access control.</p>
+
+    <div class="security-grid">
+      <!-- RBAC -->
+      <div class="security-card glass-card">
+        <h3>Role-Based Access Control</h3>
+        <div class="rbac-levels">
+          <div class="rbac-level developer">
+            <div class="rbac-role">Developer</div>
+            <div class="rbac-access">Own Projects Only</div>
+            <div class="rbac-bar"><div style="width: 25%"></div></div>
+          </div>
+          <div class="rbac-level teamlead">
+            <div class="rbac-role">Team Lead</div>
+            <div class="rbac-access">Team Projects</div>
+            <div class="rbac-bar"><div style="width: 50%"></div></div>
+          </div>
+          <div class="rbac-level manager">
+            <div class="rbac-role">Manager</div>
+            <div class="rbac-access">Department Projects</div>
+            <div class="rbac-bar"><div style="width: 75%"></div></div>
+          </div>
+          <div class="rbac-level admin">
+            <div class="rbac-role">Admin</div>
+            <div class="rbac-access">Full Organization Access</div>
+            <div class="rbac-bar"><div style="width: 100%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Security Features -->
+      <div class="security-card glass-card">
+        <h3>Security Features</h3>
+        <div class="sec-features">
+          <div class="sec-feature">
+            <span class="sec-icon">🔐</span>
+            <div>
+              <div class="sec-feat-title">End-to-End Encryption</div>
+              <div class="sec-feat-desc">AES-256 encryption at rest and in transit</div>
+            </div>
+          </div>
+          <div class="sec-feature">
+            <span class="sec-icon">📋</span>
+            <div>
+              <div class="sec-feat-title">Audit Logs</div>
+              <div class="sec-feat-desc">Every action logged with full context</div>
+            </div>
+          </div>
+          <div class="sec-feature">
+            <span class="sec-icon">🧠</span>
+            <div>
+              <div class="sec-feat-title">Permission-Aware AI</div>
+              <div class="sec-feat-desc">AI only retrieves data you're authorized to see</div>
+            </div>
+          </div>
+          <div class="sec-feature">
+            <span class="sec-icon">🎤</span>
+            <div>
+              <div class="sec-feat-title">Meeting Privacy Controls</div>
+              <div class="sec-feat-desc">Granular control over who accesses meeting data</div>
+            </div>
+          </div>
+          <div class="sec-feature">
+            <span class="sec-icon">📊</span>
+            <div>
+              <div class="sec-feat-title">Compliance Tracking</div>
+              <div class="sec-feat-desc">SOC 2, ISO 27001, GDPR compliance ready</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Audit Log Example -->
+      <div class="security-card glass-card audit-log-card">
+        <h3>Live Audit Trail</h3>
+        <div class="audit-log">
+          <div class="al-entry">
+            <div class="al-user">Tarun Singh</div>
+            <div class="al-action">Opened Meeting #21</div>
+            <div class="al-time">10:42 AM</div>
+            <div class="al-badge ok-badge">Allowed</div>
+          </div>
+          <div class="al-entry">
+            <div class="al-user">Priya Mehta</div>
+            <div class="al-action">Accessed Decision #47</div>
+            <div class="al-time">10:51 AM</div>
+            <div class="al-badge ok-badge">Allowed</div>
+          </div>
+          <div class="al-entry">
+            <div class="al-user">Ravi Kumar</div>
+            <div class="al-action">Attempted Project Alpha access</div>
+            <div class="al-time">11:03 AM</div>
+            <div class="al-badge deny-badge">Denied</div>
+          </div>
+          <div class="al-entry">
+            <div class="al-user">Admin</div>
+            <div class="al-action">Exported Knowledge Graph</div>
+            <div class="al-time">11:17 AM</div>
+            <div class="al-badge ok-badge">Allowed</div>
+          </div>
+          <div class="al-entry">
+            <div class="al-user">Sanjay Rao</div>
+            <div class="al-action">Modified Decision #89</div>
+            <div class="al-time">11:34 AM</div>
+            <div class="al-badge ok-badge">Allowed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ANALYTICS ==================== -->
+<section class="section analytics-section" id="analytics">
+  <div class="section-glow glow-purple"></div>
+  <div class="container">
+    <div class="section-badge purple">Analytics</div>
+    <h2 class="section-title">Organizational Intelligence<br /><span class="gradient-text-purple">At a Glance</span></h2>
+    <p class="section-sub">Real-time dashboards that surface what matters: compliance gaps, knowledge risks, team productivity, and collaboration health.</p>
+
+    <div class="analytics-grid">
+      <div class="analytics-card glass-card">
+        <div class="ac-title">Decision Compliance Trend</div>
+        <div class="ac-chart compliance-chart">
+          <div class="chart-bars">
+            <div class="chart-bar" style="height: 70%"><span>Jan</span></div>
+            <div class="chart-bar" style="height: 78%"><span>Feb</span></div>
+            <div class="chart-bar" style="height: 75%"><span>Mar</span></div>
+            <div class="chart-bar" style="height: 82%"><span>Apr</span></div>
+            <div class="chart-bar" style="height: 88%"><span>May</span></div>
+            <div class="chart-bar active-bar" style="height: 92%"><span>Jun</span></div>
+          </div>
+          <div class="chart-value">92% <span class="trend-up">↑ 22%</span></div>
+        </div>
+      </div>
+
+      <div class="analytics-card glass-card">
+        <div class="ac-title">Knowledge Coverage</div>
+        <div class="donut-chart">
+          <svg viewBox="0 0 100 100" width="120" height="120">
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#1e293b" stroke-width="12"/>
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#a855f7" stroke-width="12" stroke-dasharray="218 44" stroke-dashoffset="25" stroke-linecap="round"/>
+          </svg>
+          <div class="donut-center">
+            <span class="donut-val">87%</span>
+            <span class="donut-label">Covered</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="analytics-card glass-card">
+        <div class="ac-title">Ownership Risk Distribution</div>
+        <div class="risk-bars">
+          <div class="risk-row">
+            <span class="rr-label">Critical</span>
+            <div class="rr-bar"><div class="rr-fill critical" style="width: 12%"></div></div>
+            <span class="rr-val">12%</span>
+          </div>
+          <div class="risk-row">
+            <span class="rr-label">High</span>
+            <div class="rr-bar"><div class="rr-fill high" style="width: 28%"></div></div>
+            <span class="rr-val">28%</span>
+          </div>
+          <div class="risk-row">
+            <span class="rr-label">Medium</span>
+            <div class="rr-bar"><div class="rr-fill medium" style="width: 35%"></div></div>
+            <span class="rr-val">35%</span>
+          </div>
+          <div class="risk-row">
+            <span class="rr-label">Low</span>
+            <div class="rr-bar"><div class="rr-fill low" style="width: 25%"></div></div>
+            <span class="rr-val">25%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="analytics-card glass-card">
+        <div class="ac-title">Team Productivity Score</div>
+        <div class="team-scores">
+          <div class="team-row">
+            <span class="tr-name">Platform Team</span>
+            <div class="tr-bar"><div class="tr-fill" style="width: 94%; background: #10b981"></div></div>
+            <span class="tr-val">94</span>
+          </div>
+          <div class="team-row">
+            <span class="tr-name">Frontend Team</span>
+            <div class="tr-bar"><div class="tr-fill" style="width: 88%; background: #3b82f6"></div></div>
+            <span class="tr-val">88</span>
+          </div>
+          <div class="team-row">
+            <span class="tr-name">Data Science</span>
+            <div class="tr-bar"><div class="tr-fill" style="width: 76%; background: #a855f7"></div></div>
+            <span class="tr-val">76</span>
+          </div>
+          <div class="team-row">
+            <span class="tr-name">DevOps</span>
+            <div class="tr-bar"><div class="tr-fill" style="width: 82%; background: #f59e0b"></div></div>
+            <span class="tr-val">82</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="analytics-card glass-card span-2">
+        <div class="ac-title">Knowledge Health Score Over Time</div>
+        <div class="health-timeline">
+          <div class="ht-line">
+            <div class="ht-dot" style="left: 0%; bottom: 55%">
+              <div class="ht-tooltip">Jan: 55%</div>
+            </div>
+            <div class="ht-dot" style="left: 20%; bottom: 62%">
+              <div class="ht-tooltip">Feb: 62%</div>
+            </div>
+            <div class="ht-dot" style="left: 40%; bottom: 68%">
+              <div class="ht-tooltip">Mar: 68%</div>
+            </div>
+            <div class="ht-dot" style="left: 60%; bottom: 74%">
+              <div class="ht-tooltip">Apr: 74%</div>
+            </div>
+            <div class="ht-dot" style="left: 80%; bottom: 80%">
+              <div class="ht-tooltip">May: 80%</div>
+            </div>
+            <div class="ht-dot active-dot" style="left: 100%; bottom: 87%">
+              <div class="ht-tooltip">Jun: 87%</div>
+            </div>
+            <svg class="ht-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <polyline points="0,45 20,38 40,32 60,26 80,20 100,13" fill="none" stroke="#a855f7" stroke-width="0.5" opacity="0.6"/>
+              <polyline points="0,45 20,38 40,32 60,26 80,20 100,13" fill="none" stroke="url(#lineGrad)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#3b82f6"/>
+                  <stop offset="100%" stop-color="#a855f7"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="ht-labels">
+            <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+          </div>
+        </div>
+        <div class="ht-summary">Knowledge Health improved by <strong>+32%</strong> since AI Coworker OS deployment</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== DEMO REQUEST ==================== -->
+<section class="section demo-section" id="demo">
+  <div class="section-glow glow-mixed"></div>
+  <div class="container">
+    <div class="demo-content">
+      <div class="demo-text">
+        <div class="section-badge gold">Request Demo</div>
+        <h2 class="section-title" style="text-align:left; margin-bottom: 1rem">
+          The Most Dangerous Decisions<br />
+          Are The Ones <span class="gradient-text">Forgotten</span>.
+        </h2>
+        <p style="color: var(--text-secondary); margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.7">
+          The Most Dangerous Knowledge Is The Knowledge Nobody Knows Exists.
+        </p>
+        <p style="color: var(--text-muted); line-height: 1.8">
+          AI Coworker OS transforms decisions, execution, expertise, and organizational knowledge into one intelligent operating system. Join the organizations that are building the future of work.
+        </p>
+
+        <div class="demo-features">
+          <div class="df-item">✓ 30-minute personalized demo</div>
+          <div class="df-item">✓ Custom ROI analysis for your organization</div>
+          <div class="df-item">✓ Architecture review with engineering team</div>
+          <div class="df-item">✓ Pilot program available</div>
+        </div>
+      </div>
+
+      <div class="demo-form glass-card">
+        <h3>Request Access</h3>
+        <p class="form-sub">Join the waitlist for early access</p>
+        <form id="demoForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Tarun Singh" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Work Email</label>
+            <input type="email" id="email" placeholder="tarun@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" placeholder="Acme Corp" required />
+          </div>
+          <div class="form-group">
+            <label for="team-size">Team Size</label>
+            <select id="team-size">
+              <option>1–10 people</option>
+              <option>11–50 people</option>
+              <option>51–200 people</option>
+              <option selected>201–1000 people</option>
+              <option>1000+ people</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="challenge">Biggest Challenge</label>
+            <textarea id="challenge" placeholder="Describe your biggest organizational knowledge or decision challenge..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-form-submit" id="submit-btn">
+            Request Demo
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✅</div>
+          <div class="success-title">You're on the list!</div>
+          <div class="success-sub">We'll reach out within 24 hours to schedule your personalized demo.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom: 1rem">
+          <div class="logo-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="13" stroke="url(#flg1)" stroke-width="1.5"/>
+              <circle cx="14" cy="14" r="6" fill="url(#flg2)" opacity="0.8"/>
+              <path d="M14 1 L14 6 M14 22 L14 27 M1 14 L6 14 M22 14 L27 14" stroke="url(#flg1)" stroke-width="1.5" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="flg1" x1="0" y1="0" x2="28" y2="28"><stop offset="0%" stop-color="#60a5fa"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+                <linearGradient id="flg2" x1="0" y1="0" x2="28" y2="28"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <span class="logo-text">AI Coworker <span class="logo-os">OS</span></span>
+        </div>
+        <p class="footer-tagline">Decision Intelligence + Knowledge Intelligence<br />The Future Operating System For Teams</p>
+        <div class="footer-badges">
+          <span class="f-badge">🏆 Microsoft Build AI Hackathon 2025</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="fl-col">
+          <div class="fl-title">Product</div>
+          <a href="#coworker">AI Coworker</a>
+          <a href="#shadowmap">ShadowMap</a>
+          <a href="#brain">Org Brain</a>
+          <a href="#decisionos">DecisionOS</a>
+        </div>
+        <div class="fl-col">
+          <div class="fl-title">Platform</div>
+          <a href="#architecture">Architecture</a>
+          <a href="#security">Security</a>
+          <a href="#analytics">Analytics</a>
+        </div>
+        <div class="fl-col">
+          <div class="fl-title">Company</div>
+          <a href="/dashboard">Launch App</a>
+          <a href="#problem">Our Mission</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 AI Coworker OS. Built for Microsoft Build AI Hackathon. All rights reserved.</p>
+      <p class="footer-sub">No Decision Forgotten. No Task Lost. No Knowledge Lost.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -11,4 +11,5 @@ async def run_all_agents(db: AsyncSession = Depends(get_db)):
     """Trigger all risk detection agents. Returns summary of results."""
     service = RiskService(db)
     results = await service.run_all_agents()
-    return {"status": "completed", "results": results}
+    interventions = await service.run_interventions()
+    return {"status": "completed", "results": results, "interventions": interventions}

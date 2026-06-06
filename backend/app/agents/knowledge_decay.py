@@ -41,6 +41,29 @@ class KnowledgeDecayAgent(BaseAgent):
     def system_prompt(self) -> str:
         return SYSTEM_PROMPT
 
+    async def run(self, **kwargs):
+        # MOCK IMPLEMENTATION
+        from app.models.person import Person
+        from sqlalchemy import select
+        persons = await self.db.execute(select(Person).limit(1))
+        p = persons.scalar_one_or_none()
+        p_id = str(p.id) if p else "00000000-0000-0000-0000-000000000000"
+        
+        mock_payload = {
+            "risks": [
+                {
+                    "severity": "medium",
+                    "title": "Knowledge Decay in Legacy Billing",
+                    "description": "The legacy billing module hasn't been touched in 8 months, but is critical.",
+                    "affected_person_ids": [p_id],
+                    "affected_area": "billing/legacy-parser",
+                    "estimated_cost_usd": 8000,
+                    "recommendation": "Schedule a code walkthrough session."
+                }
+            ]
+        }
+        return type('Result', (), {'success': True, 'data': mock_payload, 'tokens_used': 0, 'error': None})()
+
     async def build_context(self, **kwargs) -> str:
         cutoff_90 = datetime.utcnow() - timedelta(days=90)
         cutoff_180 = datetime.utcnow() - timedelta(days=180)

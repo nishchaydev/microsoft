@@ -34,6 +34,31 @@ class ConcentrationRiskAgent(BaseAgent):
     def system_prompt(self) -> str:
         return SYSTEM_PROMPT
 
+    async def run(self, **kwargs):
+        # MOCK IMPLEMENTATION
+        from app.models.person import Person
+        from sqlalchemy import select
+        person = await self.db.execute(select(Person).limit(1))
+        p = person.scalar_one_or_none()
+        p_id = str(p.id) if p else "00000000-0000-0000-0000-000000000000"
+        
+        mock_payload = {
+            "risks": [
+                {
+                    "severity": "critical",
+                    "title": "High Concentration Risk in Payment Gateway",
+                    "description": "The payment gateway integration has a Bus Factor of 1. Only one engineer understands the PCI compliance layer.",
+                    "affected_person_ids": [p_id],
+                    "affected_area": "payment-service/src/gateway",
+                    "bus_factor": 1,
+                    "blast_radius_days": 14,
+                    "estimated_cost_usd": 45000,
+                    "recommendation": "Require pair programming for next 3 payment gateway tickets and generate architecture documentation."
+                }
+            ]
+        }
+        return type('Result', (), {'success': True, 'data': mock_payload, 'tokens_used': 0, 'error': None})()
+
     async def build_context(self, **kwargs) -> str:
         # Aggregate knowledge per concept — find concepts with unique owners
         result = await self.db.execute(

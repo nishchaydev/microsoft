@@ -5,7 +5,6 @@ import { OrgRadar } from "@/components/OrgRadar";
 import { RiskPanel } from "@/components/RiskPanel";
 import { AlertPanel } from "@/components/AlertPanel";
 import { MetricCards } from "@/components/MetricCards";
-import { Sidebar } from "@/components/Sidebar";
 import { useOrgGraph } from "@/hooks/useOrgGraph";
 import { useRisks } from "@/hooks/useRisks";
 import { useAlerts } from "@/hooks/useAlerts";
@@ -37,18 +36,25 @@ export default function Dashboard() {
         if (job.status === "completed" || job.status === "failed") break;
       }
 
-      await api.agents.runAll();
+      try {
+        await api.agents.runAll();
+      } catch (err) {
+        console.error("Agents failed to run, but data is ingested", err);
+        alert("Data loaded, but some agents failed to run. Check server logs.");
+      }
+      
       await refreshGraph();
+    } catch (err) {
+      console.error("Failed to load demo:", err);
+      alert("Failed to load demo data. Check console for details.");
     } finally {
       setDemoLoading(false);
     }
   };
 
   return (
-    <div className="flex h-screen bg-[var(--bg)] overflow-hidden">
-      <Sidebar />
-
-      <main className="flex-1 flex flex-col overflow-hidden">
+    <>
+      <main className="flex-1 flex flex-col h-full overflow-hidden">
         <header className="flex items-center justify-between px-6 py-4 border-b border-[var(--border)]">
           <div>
             <h1 className="text-xl font-semibold text-[var(--text)]">Org Radar</h1>
@@ -131,6 +137,6 @@ export default function Dashboard() {
           onClose={() => setSelectedPerson(null)}
         />
       )}
-    </div>
+    </>
   );
 }
