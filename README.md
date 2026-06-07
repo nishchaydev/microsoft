@@ -188,15 +188,16 @@ Key frontend components/hooks:
 - Node.js 20+ (frontend)
 - Python 3.11 (backend)
 
+Run the following setup commands from the repository root unless noted otherwise.
+
 ### 1) Clone & configure env
 ```bash
-cp /tmp/workspace/nishchaydev/microsoft/.env.example /tmp/workspace/nishchaydev/microsoft/.env
+cp .env.example .env
 ```
 Fill API keys as needed (`ANTHROPIC_API_KEY`, `GROQ_API_KEY`, or `GEMINI_API_KEY`).
 
 ### 2) Start full stack (recommended)
 ```bash
-cd /tmp/workspace/nishchaydev/microsoft
 docker compose up --build
 ```
 
@@ -217,7 +218,7 @@ curl -X POST http://localhost:8000/api/v1/agents/run
 
 Backend:
 ```bash
-cd /tmp/workspace/nishchaydev/microsoft/backend
+cd backend
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -226,7 +227,7 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 
 Frontend:
 ```bash
-cd /tmp/workspace/nishchaydev/microsoft/frontend
+cd frontend
 npm install
 npm run dev
 ```
@@ -339,8 +340,7 @@ Planned/desired evolution aligned with hackathon vision:
 ## Contributors
 
 - Repository owner and contributors: [`nishchaydev/microsoft`](https://github.com/nishchaydev/microsoft)
-- To list all contributors:
-  - `https://github.com/nishchaydev/microsoft/graphs/contributors`
+- [View all contributors](https://github.com/nishchaydev/microsoft/graphs/contributors)
 
 ---
 
